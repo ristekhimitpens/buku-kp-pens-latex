@@ -84,6 +84,7 @@
 % -- Urutan Pasal 4.2.1: Daftar Isi, Kata Pengantar, Daftar ---
 % -- Gambar, Daftar Tabel, Daftar Lampiran ---------------------
 \cleardoublepage
+\phantomsection
 \addcontentsline{toc}{chapter}{DAFTAR ISI}
 \tableofcontents
 
@@ -91,18 +92,20 @@
 \input{pages/kata_pengantar}
 
 \cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
 \begingroup
 \renewcommand*{\addvspace}[1]{}
 \listoffigures
 \endgroup
-\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
 
 \cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR TABEL}
 \begingroup
 \renewcommand*{\addvspace}[1]{}
 \listoftables
 \endgroup
-\addcontentsline{toc}{chapter}{DAFTAR TABEL}
 
 \input{pages/daftar_lampiran}
 
@@ -122,9 +125,10 @@
 
 % -- Daftar Pustaka -------------------------------------------
 \cleardoublepage
+\phantomsection
 \addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
 \renewcommand{\bibname}{DAFTAR PUSTAKA}
-\bibliographystyle{apalike} % urut abjad, nama-tahun (Pasal 4.2.2 no. 7)
+\bibliographystyle{refs/IEEEtranN} % format IEEE, nomor urut kemunculan
 \bibliography{refs/references}
 
 % -- Lampiran -------------------------------------------------

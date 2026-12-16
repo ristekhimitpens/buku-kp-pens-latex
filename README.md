@@ -56,7 +56,7 @@ buku-kp-pens-latex/
 |   |-- sistematika_kp.tex
 |-- refs/
 |   |-- references.bib           # Daftar pustaka
-|   |-- IEEEtranN.bst            # Gaya IEEE (tidak dipakai lagi; pustaka memakai apalike)
+|   |-- IEEEtranN.bst            # Gaya IEEE yang dipakai Daftar Pustaka
 |-- assets/pens/                 # Logo institusi
 |-- Makefile
 |-- .latexmkrc
