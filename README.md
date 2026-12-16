@@ -84,8 +84,8 @@ Setting LaTeX Workshop (`latex.tools`, `latex.recipes`, `latex.outDir`) bersifat
       "command": "latexmk",
       "args": [
         "-pdf",
-        "-outdir=build",
-        "-auxdir=build",
+        "-outdir=%OUTDIR%",
+        "-auxdir=%OUTDIR%",
         "-interaction=nonstopmode",
         "-synctex=1",
         "%DOC%"
@@ -100,7 +100,7 @@ Setting LaTeX Workshop (`latex.tools`, `latex.recipes`, `latex.outDir`) bersifat
   "latex-workshop.synctex.afterBuild.enabled": true,
   "latex-workshop.view.pdf.viewer": "tab",
   "latex-workshop.view.pdf.ref.viewer": "auto",
-  "latex-workshop.latex.outDir": "build"
+  "latex-workshop.latex.outDir": "%DIR%/build"
 }
 ```
 
