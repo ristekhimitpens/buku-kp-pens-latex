@@ -110,7 +110,7 @@
 \setcounter{tocdepth}{2}
 
 % -- Caption Gambar (Pasal 4.2.2 no. 6) -----------------------
-% "Gambar 2.1: Judul gambar", label & judul bold (contoh pedoman
+% "Gambar 2.1 Judul gambar", label & judul bold (contoh pedoman
 % hal. 26), di bawah gambar, menjorok 1 cm dari margin kiri-kanan,
 % baris lanjutan sejajar judul. Sumber 8pt ditulis setelah caption.
 \captionsetup[figure]{
@@ -123,14 +123,14 @@
   margin          = 1cm,              % menjorok 1 cm kiri-kanan (6b)
   skip            = 12pt,             % jarak 1 spasi (6i)
   name            = Gambar,
-  labelsep        = colon             % "Gambar 2.1:"
+  labelsep        = space             % "Gambar 2.1"
 }
 
 % -- Caption Tabel (Pasal 4.2.2 no. 5) ------------------------
-% "Tabel 2.1:" bold, judul 10pt normal, di atas tabel, menjorok
+% "Tabel 2.1" bold, judul 10pt normal, di atas tabel, menjorok
 % 1 cm dari margin kiri-kanan, baris lanjutan sejajar judul.
 \captionsetup[table]{
-  labelfont       = {bf},             % "Tabel 2.1:" bold (5b)
+  labelfont       = {bf},             % "Tabel 2.1" bold (5b)
   textfont        = {},               % judul 10pt normal (5e)
   font            = {normalsize},
   format          = hang,             % baris ke-2 sejajar judul (5c)
@@ -140,7 +140,7 @@
   skip            = 12pt,             % jarak 1 spasi (5i)
   position        = above,
   name            = Tabel,
-  labelsep        = colon             % "Tabel 2.1:"
+  labelsep        = space             % "Tabel 2.1"
 }
 \renewcommand{\tablename}{Tabel}
 
@@ -163,9 +163,9 @@
 \AddToHook{env/longtblr/begin}{\small\linespread{1}\selectfont}
 
 % -- Kustomisasi Khusus longtblr ------------------------------
-% Caption longtblr disamakan dengan tabel biasa: "Tabel 2.1:" bold,
+% Caption longtblr disamakan dengan tabel biasa: "Tabel 2.1" bold,
 % judul 10pt normal, rata kiri.
-\DefTblrTemplate{caption-sep}{default}{:\space}
+\DefTblrTemplate{caption-sep}{default}{\space}
 \SetTblrStyle{caption-tag}{font=\normalsize\bfseries}
 \SetTblrStyle{caption-text}{font=\normalsize}
 \SetTblrStyle{caption-halign}{l}
